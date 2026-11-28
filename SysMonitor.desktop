@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=SysMonitor
+Comment=Lightweight System Stats & Temperature Monitor
+Exec=/home/prem/Desktop/SysMonitor/launch.sh
+Icon=utilities-system-monitor
+Terminal=false
+Categories=System;Monitor;
